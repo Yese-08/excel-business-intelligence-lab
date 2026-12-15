@@ -1,0 +1,6 @@
+Hoja	Contenido
+Source_Data	Base de datos recibida.
+Validation_Rules	Reglas de calidad.
+Validation_Results	Resultado de cada validación.
+Error_Log	Registros con problemas.
+Quality_Summary	Indicadores de calidad.
