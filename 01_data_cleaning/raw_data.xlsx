@@ -1,1 +1,5 @@
-jl
+Hoja	Contenido
+Raw_Data	Datos originales sin modificar.
+Cleaning_Process	Registro de problemas identificados.
+Cleaned_Data	Información corregida.
+Summary	Resumen de los cambios realizados.
